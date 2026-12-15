@@ -6,6 +6,14 @@ golden/tiny
 
 # Golden scripts
 scripts/golden
+
 # Converted models
 models/
 *.gguf
+
+# build files
+build/
+
+# Generated files
+cpp.txt
+series.txt
